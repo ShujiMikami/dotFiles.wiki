@@ -1,4 +1,4 @@
-Macの設定ファイルたち&br
+Macの設定ファイルたち&br;
 .bashrc
 .bash_profile
 Vimの設定ファイルたち
