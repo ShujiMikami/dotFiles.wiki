@@ -6,3 +6,5 @@ Vimの設定ファイルたち
 .vim  
 これら全てを, ln -sにより,  
 ユーザごとのホームディレクトリにシンボリックリンクを貼ること  
+MacVimに設定を反映させるには, /Applications/MacVim.app/Resources/vim/ にある, vimrc, gvimrcを削除すること  
+
