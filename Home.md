@@ -1,7 +1,7 @@
-Macの設定ファイルたち  
+## Macの設定ファイルたち  
 .bashrc  
 .bash_profile  
-Vimの設定ファイルたち  
+## Vimの設定ファイルたち  
 .vimrc  
 .vim  
 これら全てを, ln -sにより,  
