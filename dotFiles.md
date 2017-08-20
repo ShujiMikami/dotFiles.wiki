@@ -1,5 +1,5 @@
 ## 含まれているファイル
-### Macの設定ファイルたち  
+### Macのbash設定ファイルたち  
 .bashrc  
 .bash_profile  
 ### Vimの設定ファイルたち  
